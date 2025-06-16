@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <g id="ft_ic_filelink" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <path d="M14,2 L6,2 C4.9,2 4.01,2.9 4.01,4 L4,20 C4,21.1 4.89,22 5.99,22 L18,22 C19.1,22 20,21.1 20,20 L20,8 L14,2 Z M12,19 C11.45,19 11,18.55 11,18 C11,17.45 11.45,17 12,17 C12.55,17 13,17.45 13,18 C13,18.55 12.55,19 12,19 Z M14,13 L10,13 C9.45,13 9,12.55 9,12 C9,11.45 9.45,11 10,11 L14,11 C14.55,11 15,11.45 15,12 C15,12.55 14.55,13 14,13 Z" id="Shape" fill="#00BCD4"></path>
+        <path d="M13,8.5 L19,14.5" id="Path" stroke="#00BCD4" stroke-width="2"></path>
+        <circle id="Oval" fill="#00BCD4" cx="19" cy="14.5" r="2"></circle>
+        <circle id="Oval" fill="#00BCD4" cx="13" cy="8.5" r="2"></circle>
+    </g>
+</svg>

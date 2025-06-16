@@ -485,7 +485,9 @@
         "SEARCH": "Search",
         "NEXT": "Next",
         "SELECT_FILE_TEMPLATE_TITLE": "Select a document template",
-        "SELECT_FOLDER_TEMPLATE_TITLE": "Select a folder template"
+        "SELECT_FOLDER_TEMPLATE_TITLE": "Select a folder template",
+        "CREATE_SHORTCUT": "Create Shortcut",
+        "CREATE_SHORTCUT_TITLE": "Create Shortcut"
     },
     "NODE_FROM_TEMPLATE": {
         "CANCEL": "CANCEL",

@@ -23,7 +23,7 @@
  */
 
 import { BrowserModule } from '@angular/platform-browser';
-import { NgModule } from '@angular/core';
+import { NgModule, CUSTOM_ELEMENTS_SCHEMA } from '@angular/core';
 import { BrowserAnimationsModule, NoopAnimationsModule } from '@angular/platform-browser/animations';
 import { AuthGuard, AuthModule, CoreModule, TRANSLATION_PROVIDER } from '@alfresco/adf-core';
 import { AppService } from '@alfresco/aca-shared';
@@ -57,6 +57,7 @@ import { SHELL_APP_SERVICE, SHELL_AUTH_TOKEN, ShellModule } from '@alfresco/adf-
 import { StoreDevtoolsModule } from '@ngrx/store-devtools';
 import { APP_ROUTES } from './app.routes';
 import { MatIconRegistry } from '@angular/material/icon';
+import { CustomCopyDialogModule } from './components/custom-copy-dialog/custom-copy-dialog.module';
 
 registerLocaleData(localeFr);
 registerLocaleData(localeDe);
@@ -88,6 +89,8 @@ registerLocaleData(localeSv);
       enableTracing: false // enable for debug only
     }),
     AppExtensionsModule,
+    // Import CustomCopyDialogModule directement depuis le chemin relatif
+    CustomCopyDialogModule,
     ShellModule.withRoutes({
       shellChildren: [CONTENT_LAYOUT_ROUTES]
     }),
@@ -95,7 +98,10 @@ registerLocaleData(localeSv);
     AuthModule.forRoot({ useHash: true })
   ],
   providers: [
-    { provide: ContentVersionService, useClass: ContentUrlService },
+    {
+      provide: ContentVersionService,
+      useClass: ContentUrlService
+    },
     {
       provide: SHELL_APP_SERVICE,
       useClass: AppService
@@ -113,7 +119,10 @@ registerLocaleData(localeSv);
       }
     }
   ],
-  declarations: [AppComponent],
+  declarations: [
+    AppComponent
+  ],
+  schemas: [CUSTOM_ELEMENTS_SCHEMA],
   bootstrap: [AppComponent]
 })
 export class AppModule {

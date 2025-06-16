@@ -485,7 +485,9 @@
         "SEARCH": "Rechercher",
         "NEXT": "Suivant",
         "SELECT_FILE_TEMPLATE_TITLE": "Sélectionner un modèle de document",
-        "SELECT_FOLDER_TEMPLATE_TITLE": "Sélectionner un modèle de dossier"
+        "SELECT_FOLDER_TEMPLATE_TITLE": "Sélectionner un modèle de dossier",
+        "CREATE_SHORTCUT": "Créer un raccourci",
+        "CREATE_SHORTCUT_TITLE": "Créer un raccourci"
     },
     "NODE_FROM_TEMPLATE": {
         "CANCEL": "Annuler",
